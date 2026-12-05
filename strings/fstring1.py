@@ -1,0 +1,4 @@
+#special string-fstring or format string
+name = input("What's your name?")
+print(f"hello, {name}")
+
